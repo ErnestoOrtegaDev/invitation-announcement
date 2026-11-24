@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Revelación de Sexo | 22 de diciembre",
+  title: "Revelación de Género | 22 de diciembre",
   description: "Acompáñanos a descubrir si nuestro bebé será niño o niña.",
 };
 

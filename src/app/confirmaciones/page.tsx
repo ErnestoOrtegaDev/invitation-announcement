@@ -39,7 +39,7 @@ export default async function ConfirmationsPage({ searchParams }: { searchParams
 
   return (
     <main className="dashboard-page">
-      <header className="dashboard-header"><p className="eyebrow">Revelación de Sexo</p><h1>Confirmaciones</h1><p>Datos actualizados al abrir esta página.</p></header>
+      <header className="dashboard-header"><p className="eyebrow">Revelación de Género</p><h1>Confirmaciones</h1><p>Datos actualizados al abrir esta página.</p></header>
       <section className="dashboard-stats" aria-label="Resumen de asistentes">
         <article><CheckCircle2 aria-hidden="true" /><strong>{attending.length}</strong><span>confirmaciones</span></article>
         <article><UsersRound aria-hidden="true" /><strong>{people}</strong><span>personas asistirán</span></article>
