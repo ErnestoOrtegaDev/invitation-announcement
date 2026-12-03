@@ -8,6 +8,7 @@ export type Confirmation = {
   attendance: "confirmed" | "declined";
   guest_count: number;
   created_at: string;
+  status: "activo" | "inactivo";
 };
 
 function dashboardSecret() {
@@ -42,7 +43,7 @@ export async function getConfirmations(): Promise<Confirmation[]> {
   if (!url || !secret) throw new Error("Falta configurar Supabase.");
 
   const response = await fetch(
-    `${url}/rest/v1/rsvp_confirmations?select=id,name,attendance,guest_count,created_at&order=created_at.desc`,
+    `${url}/rest/v1/rsvp_confirmations?select=id,name,attendance,guest_count,created_at,status&order=created_at.desc`,
     {
       headers: { apikey: secret, Authorization: `Bearer ${secret}` },
       cache: "no-store",
